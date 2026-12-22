@@ -15,7 +15,7 @@ Software Engineering Student | Full-Stack Developer
 <p> <img src="https://skillicons.dev/icons?i=python,java,cs,c,cpp,js,ts,php&perline=8" /> </p>
 
 🌐 Full-Stack Development
-<p> <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,bootstrap,spring,nestjs,symfony,dotnet,flask,fastapi,nodejs,php&perline=7" /> </p>
+<p> <img src="https://skillicons.dev/icons?i=react,angular,nextjs,html,css,bootstrap,spring,nestjs,symfony,dotnet,nodejs,php&perline=7" /> </p>
 
 🤖 AI & Machine Learning
 <p> <img src="https://skillicons.dev/icons?i=python,pytorch,tensorflow,sklearn&perline=5" /> </p>
@@ -25,7 +25,7 @@ Pandas · NumPy · Scikit-learn · Deep Learning · Data Analysis
 🧠 AI Agents, LLMs & Intelligent Systems
 <p> <img src="https://skillicons.dev/icons?i=python&perline=5" /> </p>
 
-LangChain · Hugging Face · Ollama · LLMs · AI Agents · RAG · Vector Databases · Knowledge Graphs · Neo4j
+LangChain · Hugging Face · Ollama · LLMs · AI Agents · RAG · Vector Databases · Knowledge Graphs 
 
 🗄️ Databases
 <p> <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,sqlite,redis&perline=5" /> </p>
@@ -36,10 +36,6 @@ LangChain · Hugging Face · Ollama · LLMs · AI Agents · RAG · Vector Databa
 ☁️ DevOps & Cloud
 <p> <img src="https://skillicons.dev/icons?i=docker,linux,githubactions,aws,azure,vercel&perline=6" /> </p>
 
-📊 GitHub Statistics
-<p align="center"> <img height="160" src="https://github-readme-stats.vercel.app/api?username=jihensomai&show_icons=true&theme=tokyonight&hide_border=true" /> <img height="160" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jihensomai&layout=compact&theme=tokyonight&hide_border=true" /> </p>
-
-<p align="center"> <img src="https://streak-stats.demolab.com?user=jihensomai&theme=tokyonight&hide_border=true" /> </p>
 
 📫 Connect with Me
 <p align="center"> <a href="https://github.com/jihensomai"> <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" /> </a> <a href="https://www.linkedin.com/in/jihen-somai-a3953327b/"> <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /> </a> <a href="mailto:jihen.somai@insat.ucar.tn"> <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" /> </a> </p>
