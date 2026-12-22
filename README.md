@@ -1,5 +1,4 @@
-jihensomai/README.md
-Hi 👋, I'm Jihen Somai
+I'm Jihen Somai
 Software Engineering Student | Full-Stack Developer
 📍 Tunisia 🇹🇳
 
