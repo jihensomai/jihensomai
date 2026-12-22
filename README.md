@@ -1,9 +1,9 @@
 <h1 align="center">Hi, I'm Jihen Somai</h1>
-<h3 align="center">Software Engineering Student | Full-Stack Developer</h3>
+<h3 align="center">Software Engineering Student</h3>
 <p align="center">Tunisia</p>
 <p align="center">
   
-<img alt="Terminal typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=5AF78E&vCenter=true&width=700&lines=jihen%40github%3A~%24+echo+%27Software+Engineering+Student%27;jihen%40github%3A~%24+echo+%27Full-Stack+Developer%27;jihen%40github%3A~%24+echo+%27Exploring+AI+%26+Machine+Learning%27;jihen%40github%3A~%24+echo+%27Always+learning%2C+always+building%27" />
+<img alt="Terminal typing animation" src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=1000&color=5AF78E&vCenter=true&width=700&lines=jihen%40github%3A~%24+echo+%27Software+Engineering+Student%27;jihen%40github%3A~%24+echo+%27Exploring+AI+%26+Machine+Learning%27;jihen%40github%3A~%24+echo+%27Always+learning%2C+always+building%27" />
 </p>
 💻 Programming Languages
 <p> <img src="https://skillicons.dev/icons?i=python,java,cs,c,cpp,js,ts,php&perline=8" /> </p>
